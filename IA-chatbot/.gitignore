@@ -1,0 +1,59 @@
+/target/
+# Ignorar as credenciais do Google
+src/main/resources/credentials.json
+
+# Ignorar a pasta de tokens de login (onde fica o StoredCredential)
+/tokens/
+
+# Ignorar arquivos de configuração local que podem ter senhas
+config.properties
+.env
+
+# Ignorar arquivos do próprio Eclipse e arquivos compilados
+bin/
+*.class
+.settings/
+.project
+.classpath
+
+
+# --- SEGURANÇA (Obrigatório para o seu caso) ---
+# Ignora as chaves do Google que o GitHub bloqueou
+src/main/resources/credentials.json
+/tokens/
+StoredCredential
+
+# Ignora o arquivo de senhas que criamos (Aiven)
+config.properties
+.env
+
+# --- ARQUIVOS DO ECLIPSE ---
+.metadata/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.settings/
+.project
+.classpath
+.factorypath
+
+# --- ARQUIVOS DE COMPILAÇÃO (MAVEN) ---
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.restoreBackup
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# --- SISTEMA OPERACIONAL ---
+Thumbs.db
+Desktop.ini
+.DS_Store
